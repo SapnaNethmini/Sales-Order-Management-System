@@ -1,6 +1,6 @@
 import React from 'react';
 
-// ─── TopBar ──────────────────────────────────────────────────────────────────
+// Top Bar
 export function TopBar({ title }) {
   return (
     <div className="topbar no-print" style={{
@@ -21,7 +21,7 @@ export function TopBar({ title }) {
   );
 }
 
-// ─── Button ──────────────────────────────────────────────────────────────────
+//Button
 export function Button({ children, variant = 'primary', size = 'md', onClick, type = 'button', disabled }) {
   const base = {
     display: 'inline-flex', alignItems: 'center', gap: 6,
@@ -45,7 +45,7 @@ export function Button({ children, variant = 'primary', size = 'md', onClick, ty
   );
 }
 
-// ─── FieldRow ────────────────────────────────────────────────────────────────
+//FieldRow
 export function FieldRow({ label, children, alignTop }) {
   return (
     <div style={{ display: 'flex', alignItems: alignTop ? 'flex-start' : 'center', marginBottom: 10, gap: 10 }}>
@@ -57,7 +57,7 @@ export function FieldRow({ label, children, alignTop }) {
   );
 }
 
-// ─── FieldInput ──────────────────────────────────────────────────────────────
+//FieldInput
 export function FieldInput({ value, onChange, type = 'text', disabled, rows }) {
   const style = {
     flex: 1, padding: '7px 10px', border: '1.5px solid #cbd5e1',
@@ -70,7 +70,7 @@ export function FieldInput({ value, onChange, type = 'text', disabled, rows }) {
   return <input style={style} type={type} value={value} onChange={onChange} disabled={disabled} />;
 }
 
-// ─── FormSection ─────────────────────────────────────────────────────────────
+//FormSection
 export function FormSection({ title, children }) {
   return (
     <div style={{ background: 'white', borderRadius: 12, border: '1.5px solid #dbeafe', padding: 20, boxShadow: '0 1px 8px rgba(15,39,68,0.05)' }}>
@@ -82,7 +82,7 @@ export function FormSection({ title, children }) {
   );
 }
 
-// ─── Card ────────────────────────────────────────────────────────────────────
+//Card
 export function Card({ children }) {
   return (
     <div style={{ background: 'white', borderRadius: 14, border: '1.5px solid #dbeafe', overflow: 'hidden', boxShadow: '0 2px 16px rgba(15,39,68,0.07)' }}>
@@ -91,7 +91,7 @@ export function Card({ children }) {
   );
 }
 
-// ─── Badge ───────────────────────────────────────────────────────────────────
+//Badge
 export function Badge({ children }) {
   return (
     <span style={{ display: 'inline-block', padding: '3px 9px', borderRadius: 20, fontSize: 11, fontWeight: 600, background: '#bfdbfe', color: '#1a3a6b' }}>

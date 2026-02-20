@@ -78,7 +78,7 @@ public class SalesOrderServiceImpl implements SalesOrderService {
         salesOrderRepository.deleteById(id);
     }
 
-    // ─── Helpers ────────────────────────────────────────────────────────────
+    //Helpers
 
     private SalesOrder buildEntity(SalesOrder order, SalesOrderDTO dto) {
         order.setInvoiceNo(dto.getInvoiceNo());

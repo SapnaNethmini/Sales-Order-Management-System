@@ -5,18 +5,18 @@ const api = axios.create({
   headers: { 'Content-Type': 'application/json' },
 });
 
-// ── Clients ──────────────────────────────────────────────────────────────────
+//Clients 
 export const clientsApi = {
   getAll: () => api.get('/clients').then(r => r.data),
   getById: (id) => api.get(`/clients/${id}`).then(r => r.data),
 };
 
-// ── Items ────────────────────────────────────────────────────────────────────
+//Items 
 export const itemsApi = {
   getAll: () => api.get('/items').then(r => r.data),
 };
 
-// ── Sales Orders ─────────────────────────────────────────────────────────────
+//Sales Orders 
 export const ordersApi = {
   getAll: () => api.get('/orders').then(r => r.data),
   getById: (id) => api.get(`/orders/${id}`).then(r => r.data),
